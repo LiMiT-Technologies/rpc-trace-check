@@ -1,0 +1,3 @@
+{"from":"client","ms":0,"message":{"jsonrpc":"2.0","method":"notifications/initialized"}}
+{"from":"client","ms":1,"message":{"jsonrpc":"2.0","id":1,"method":"tools/list"}}
+{"from":"server","ms":25,"message":{"jsonrpc":"2.0","id":1,"result":{"tools":[]}}}
